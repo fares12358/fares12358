@@ -6,7 +6,7 @@
   <a href="https://linkedin.com/in/fares-mohamed-dev">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://fares-dev.com">
+  <a href="https://fares-dev.tech">
     <img src="https://img.shields.io/badge/Portfolio-0EA5A4?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:fares.dev.m@gmail.com">
@@ -29,8 +29,8 @@ Freelance **MERN Stack Developer** with **10+ full-stack production systems** de
 - 🏗️ Currently building production-grade SaaS systems independently
 - 🎓 B.Sc. Information & Communications Technology — New Cairo Technological University *(Graduated July 2026)*
 - 🌍 Based in **Cairo, Egypt** — Remote-ready
-- 💼 All projects available at **[fares-dev.com](https://fares-dev.com)**
-- 📄 Resume: **[fares-dev.com/pdf/cv.pdf](https://fares-dev.com/pdf/cv.pdf)**
+- 💼 All projects available at **[fares-dev.tech](https://fares-dev.tech)**
+- 📄 Resume: **[fares-dev.tech/pdf/cv.pdf](https://fares-dev.tech/pdf/cv.pdf)**
 - 📬 Reach me at **fares.dev.m@gmail.com**
 
 ---
@@ -39,15 +39,15 @@ Freelance **MERN Stack Developer** with **10+ full-stack production systems** de
 
 | Project | Description | Stack | Live |
 |--------|-------------|-------|------|
-| **DentOS** | Multi-tenant dental clinic SaaS — 36 sprints, 336/336 tests passing, full RBAC, real-time chat, PHI isolation | Next.js, Node, MongoDB, Vitest, Playwright | [▶ Live](https://fares-dev.com/Dentos) |
-| **Logistics SaaS** | Shipping operations platform — 23 modules, dual-layer booking, 7 report types, fleet analytics | Next.js 15, Express, MongoDB | [▶ Live](https://fares-dev.com/Logistics) |
-| **Aqarnna** | Real estate platform — 50,000+ users, 500ms load time, EasyKash payments, RTL Arabic UI | Next.js, Node, MongoDB | [▶ Live](https://fares-dev.com/Aqarnna) |
-| **E-Commerce** | Full-stack store — 5,000+ MAU, Stripe checkout, Pusher real-time sync, admin analytics | React, Express, MongoDB, Stripe | [▶ Live](https://fares-dev.com/Ecommerce) |
-| **ERP System** | Multi-tenant ERP — 500,000+ invoices/month, 100+ workspaces, invoice engine, RBAC | Node, Express, MongoDB, Chart.js | [▶ Live](https://fares-dev.com/ERP) |
-| **Aamana Classroom** | LMS platform — 100 students, Stripe subscriptions, 7-tab workspace, RTL Arabic | Next.js, Node, MongoDB, Stripe | [▶ Live](https://fares-dev.com/Aamana) |
-| **Rock Bridge** | Corporate site + admin system — delivered solo in 1 week, 2,500+ quote submissions | React, Express, MongoDB | [▶ Live](https://fares-dev.com/RockBridge) |
-| **MultiFaith** | Gov-affiliated economic support platform — 600,000+ applicant forms (Backend) | Node, Express, MongoDB | [▶ Live](https://fares-dev.com/MultiFaith) |
-| **LectureBrain** | AI study platform — lecture summarizer & exam generator (Frontend) | Vite, React, Tailwind CSS | [▶ Live](https://fares-dev.com/LectureBrain) |
+| **DentOS** | Multi-tenant dental clinic SaaS — 36 sprints, 336/336 tests passing, full RBAC, real-time chat, PHI isolation | Next.js, Node, MongoDB, Vitest, Playwright | [▶ Live](https://fares-dev.tech/Dentos) |
+| **Logistics SaaS** | Shipping operations platform — 23 modules, dual-layer booking, 7 report types, fleet analytics | Next.js 15, Express, MongoDB | [▶ Live](https://fares-dev.tech/Logistics) |
+| **Aqarnna** | Real estate platform — 50,000+ users, 500ms load time, EasyKash payments, RTL Arabic UI | Next.js, Node, MongoDB | [▶ Live](https://fares-dev.tech/Aqarnna) |
+| **E-Commerce** | Full-stack store — 5,000+ MAU, Stripe checkout, Pusher real-time sync, admin analytics | React, Express, MongoDB, Stripe | [▶ Live](https://fares-dev.tech/Ecommerce) |
+| **ERP System** | Multi-tenant ERP — 500,000+ invoices/month, 100+ workspaces, invoice engine, RBAC | Node, Express, MongoDB, Chart.js | [▶ Live](https://fares-dev.tech/ERP) |
+| **Aamana Classroom** | LMS platform — 100 students, Stripe subscriptions, 7-tab workspace, RTL Arabic | Next.js, Node, MongoDB, Stripe | [▶ Live](https://fares-dev.tech/Aamana) |
+| **Rock Bridge** | Corporate site + admin system — delivered solo in 1 week, 2,500+ quote submissions | React, Express, MongoDB | [▶ Live](https://fares-dev.tech/RockBridge) |
+| **MultiFaith** | Gov-affiliated economic support platform — 600,000+ applicant forms (Backend) | Node, Express, MongoDB | [▶ Live](https://fares-dev.tech/MultiFaith) |
+| **LectureBrain** | AI study platform — lecture summarizer & exam generator (Frontend) | Vite, React, Tailwind CSS | [▶ Live](https://fares-dev.tech/LectureBrain) |
 
 ---
 
@@ -138,5 +138,5 @@ Freelance **MERN Stack Developer** with **10+ full-stack production systems** de
 
 <p align="center">
   <b>💬 Ask me about React · Next.js · TypeScript · Node.js · MongoDB · Express</b><br/>
-  <b>📬 fares.dev.m@gmail.com · <a href="https://fares-dev.com">fares-dev.com</a></b>
+  <b>📬 fares.dev.m@gmail.com · <a href="https://fares-dev.tech">fares-dev.tech</a></b>
 </p>
